@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer orbital void ring -->
+    <path
+        android:pathData="M54,30 A24,24 0 1,1 53.99,30 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#F4F4F6"
+        android:fillColor="#00000000"/>
+    <!-- Subtle inner eclipsed arc -->
+    <path
+        android:pathData="M43,39 A17,17 0 1,1 43,69"
+        android:strokeWidth="2.5"
+        android:strokeColor="#A78BFA"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"/>
+    <!-- Minimalist play triangle inside the void -->
+    <path
+        android:fillColor="#F4F4F6"
+        android:pathData="M49,45.5 L63,54 L49,62.5 Z"/>
+</vector>
